@@ -7,3 +7,5 @@ For current research-specific scope and the pre-pilot reference, follow [RESEARC
 Claude-specific notes:
 - `.claude/settings.local.json` is git-ignored.
 - Memory/notes must not contain participant data or secrets.
+
+For manuscript work read [the paper index](report/README.md) and [PAPER-001](report/06-handoff.md). These are editorial references. AGENTS.md and the current protocol retain authority.
