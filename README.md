@@ -1,5 +1,7 @@
 # EMG-MCI-AAC — UCL RMMS Individual Project
 
+**[Paper workspace · 论文迭代与 Claude 交接](report/README.md)** · [14 December update](report/05-update-2026-12-14.md) · [PAPER-001](report/06-handoff.md). The paper history is separate from the pre-pilot protocol.
+
 This project investigates how reliably a single-channel surface electromyography (sEMG)-based muscle-computer interface can translate voluntary muscle activity into binary commands for augmentative and alternative communication (AAC), in the context of post-stroke aphasia with upper-limb motor impairment.
 
 **Current research reference:** [v0.2.0 pre-pilot design](docs/research/v0.2.0/README.md), dated 2 December 2026. This is a proposed design and protocol, not validated hardware or experimental findings. Earlier records are retained as historical versions.

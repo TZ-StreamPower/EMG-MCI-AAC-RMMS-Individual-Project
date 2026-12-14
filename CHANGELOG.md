@@ -1,5 +1,8 @@
 # Changelog
 
+## [Unreleased] — Paper history · 14 December 2026
+- Added report/ with the CareThread to MuscleTalk evidence history, manuscript migration, figure plan and cross-repository writing handoff. Protocol and hardware status unchanged.
+
 ## [v0.2.0] — Current pre-pilot research reference (2 December 2026)
 ### Changed
 - Adopted `docs/research/v0.2.0/` as the current authoritative pre-pilot research reference while retaining previous versions.
