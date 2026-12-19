@@ -12,6 +12,7 @@
 | [04 · Evidence and figures](04-evidence.md) | What comparison or artefact would support each claim? |
 | [05 · Current project update](05-update-2026-12-14.md) | What changed since Update #2 and what remains unverified? |
 | [06 · Claude handoff](06-handoff.md) | What should the next writing session produce? |
+| [07 · 19 December writing reference](07-update-2026-12-19.md) | How should the current manuscript separate verified checks, future evaluation and AI disclosure? |
 
 ## Authority and versioning
 
@@ -22,4 +23,4 @@ Read [research scope](../RESEARCH_SCOPE.md) and the [v0.2.0 pre-pilot reference]
 - [MuscleTalk-AAC PR #1](https://github.com/TZ-StreamPower/MuscleTalk-AAC/pull/1) tracks RQ2 interaction and the device. Keep the shorter product-side paper notes aligned with this folder.
 - The literature workspace supports search and source extraction. Its software version cannot establish which studies were read. Retain private notes, PDFs and physiological material outside this public repository.
 
-**中文入口**　先读 05 了解最新状态，再读 03 写章节。回查设计理由用 02 和 01，判断图表能否支撑表述用 04。独立写作任务见 06。不要把产品版本、实验协议版本、论文草稿版本或课程审批状态混为一谈。
+**中文入口**　先读 07 了解最新写作交接，再读 03 写章节；05 保留 14 日状态。回查设计理由用 02 和 01，判断图表能否支撑表述用 04。独立写作任务见 06。不要把产品版本、实验协议版本、论文草稿版本或课程审批状态混为一谈。
